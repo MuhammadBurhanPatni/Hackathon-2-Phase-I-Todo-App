@@ -1,55 +1,59 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: 1.0.0 → 1.0.0 (initial creation)
+- Modified principles: None (new constitution)
+- Added sections: All principles and sections
+- Removed sections: None
+- Templates requiring updates: ✅ .specify/templates/plan-template.md, ✅ .specify/templates/spec-template.md, ✅ .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+
+# Hackathon 2 Phase I Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Spec-Driven Development Mandate
+All features must follow the mandatory spec-driven development workflow: spec → plan → tasks → implementation. No feature implementation may begin without a complete and approved specification document.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. High Code Quality Standards
+All code must maintain clean, readable, and modular Python standards. Code must be self-contained, well-documented, and follow established patterns. Clear purpose required - no organizational-only modules.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clear Separation of Concerns
+Maintain clear separation of concerns between CLI, services, models, and utilities. Each component must have a single, well-defined responsibility and clear interfaces between components.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Consistent Command-Line User Experience
+Provide consistent and intuitive command-line user experience. Follow standard CLI patterns: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats; Clear help documentation required.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Strong Input Validation and Error Handling
+Implement strong input validation and graceful error handling. All user inputs must be validated before processing; errors must be handled gracefully with clear, actionable messages to users.
 
-### [PRINCIPLE_6_NAME]
+### VI. In-Memory Data Handling Only
+Handle data in-memory only unless a future phase explicitly changes this requirement. No persistent storage implementation unless explicitly authorized in a future phase.
 
+### VII. Interactive CLI Performance
+Maintain performance suitable for interactive CLI usage. All commands must complete within reasonable timeframes for interactive use; optimize for responsiveness over batch processing efficiency.
 
-[PRINCIPLE__DESCRIPTION]
+### VIII. Testability and Correctness Focus
+Prioritize testability and correctness over premature optimization. All code must be testable; focus on correctness first, performance second. Test-driven development encouraged where appropriate.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### IX. Claude Code Project Structure Responsibility
+Claude Code is responsible for project structure, tooling, and setup. All project scaffolding, configuration, and development environment setup is managed by Claude Code according to established patterns.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### X. Strict Phase Boundaries
+Maintain strict phase boundaries with no future-scope leakage. Each phase must be completed according to its defined scope without implementing features or capabilities from future phases.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Additional Development Constraints
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Technology stack requirements: Python-based CLI application with standard libraries only. Deployment policies: Single executable or simple Python package distribution. Compliance standards: Follow standard Python best practices and security guidelines.
+
+## Development Workflow
+
+Code review requirements: All changes require review before merge. Testing gates: All tests must pass before merge. Deployment approval process: Follow standard git workflow with feature branches and pull requests. All changes must include appropriate test coverage.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices and guidelines. All development activities must comply with these principles. Amendments require formal documentation and approval process.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+All PRs/reviews must verify compliance with these principles; Complexity must be justified with clear rationale; Use project documentation for runtime development guidance.
+
+**Version**: 1.0.0 | **Ratified**: 2026-01-01 | **Last Amended**: 2026-01-01
